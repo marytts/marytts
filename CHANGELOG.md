@@ -4,6 +4,10 @@ MaryTTS
 [Unreleased]
 ------------
 
+### Added
+
+* Dependency verification
+
 ### Changed
 
 * Build with Gradle v7.6.6
