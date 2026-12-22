@@ -12,7 +12,7 @@ MaryTTS
 
 ### Changed
 
-* Build with Gradle v7.6.6
+* Build with Gradle v8.14.9
 * Improve publishing
 * Ported runtime Groovy classes to Java (specifically, in Luxembourgish language component)
 * Upgraded dependencies
