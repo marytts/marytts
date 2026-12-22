@@ -23,7 +23,9 @@ MaryTTS
 * Add compability with Java 11 and 17
 * Lock down Java compatibility to 1.8
 * Reduce non-API dependency leakage (particularly `groovy-all`)
-* Dependency resolution errors following JCenter shutdown
+* Dependency resolution errors following
+  * JCenter shutdown
+  * OpenNLP model hosting changes
 * Javadoc errors in legacy, third-party code
 
 ### Removed

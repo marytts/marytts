@@ -21,8 +21,7 @@ repositories {
     exclusiveContent {
         forRepository {
             ivy {
-                url = 'http://opennlp.sourceforge.net'
-                allowInsecureProtocol = true
+                url = 'https://downloads.sourceforge.net/project/opennlp/'
                 patternLayout {
                     artifact 'models-[revision]/[module].[ext]'
                 }
