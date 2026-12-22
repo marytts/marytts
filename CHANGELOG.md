@@ -6,6 +6,7 @@ MaryTTS
 
 ### Added
 
+* Actions dependency locking
 * Dependency verification
 
 ### Changed
