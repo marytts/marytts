@@ -8,6 +8,7 @@ MaryTTS
 
 * Actions dependency locking
 * Dependency verification
+* Dependency version locking
 
 ### Changed
 
