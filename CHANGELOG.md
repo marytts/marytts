@@ -16,6 +16,7 @@ MaryTTS
 * Improve publishing
 * Ported runtime Groovy classes to Java (specifically, in Luxembourgish language component)
 * Upgraded dependencies
+* Upgraded plugins
 
 ### Fixed
 
