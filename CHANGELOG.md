@@ -4,9 +4,15 @@ MaryTTS
 [Unreleased]
 ------------
 
+### Added
+
+* Actions dependency locking
+* Dependency verification
+* Dependency version locking
+
 ### Changed
 
-* Build with Gradle v7.6.4
+* Build with Gradle v7.6.6
 * Improve publishing
 * Ported runtime Groovy classes to Java (specifically, in Luxembourgish language component)
 * Upgraded dependencies

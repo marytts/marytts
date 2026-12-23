@@ -1,5 +1,9 @@
 apply plugin: 'application'
 
+dependencyLocking {
+    lockAllConfigurations()
+}
+
 dependencies {
     runtimeOnly project(':marytts-runtime')
     runtimeOnly project(':marytts-languages').subprojects
