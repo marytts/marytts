@@ -29,6 +29,7 @@ MaryTTS
   * JCenter shutdown
   * OpenNLP model hosting changes
 * Javadoc errors in legacy, third-party code
+* Gradle deprecations
 
 ### Removed
 
