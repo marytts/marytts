@@ -2,16 +2,22 @@ name: CI
 
 on:
   push:
-    branches: [ master ]
+    branches:
+      - master
   pull_request:
-    branches: [ master ]
+    branches:
+      - master
   workflow_dispatch:
 
 jobs:
   build:
     strategy:
       matrix:
-        java_version: [ 8, 11, 17, 21 ]
+        java_version:
+          - 8
+          - 11
+          - 17
+          - 21
     runs-on: ubuntu-24.04
 
     steps:
