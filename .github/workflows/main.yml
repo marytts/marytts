@@ -12,7 +12,7 @@ jobs:
     strategy:
       matrix:
         java_version: [ 8, 11, 17, 21 ]
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
 
     steps:
       - uses: actions/checkout@v4.4.0
