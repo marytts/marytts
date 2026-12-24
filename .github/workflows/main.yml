@@ -33,6 +33,8 @@ jobs:
           distribution: zulu
           java-version: ${{ matrix.java_version }}
 
-      - uses: gradle/actions/setup-gradle@v4.4.4
+      - uses: gradle/actions/setup-gradle@v6.5.0
+        with:
+          cache-provider: basic
 
       - run: ./gradlew build --warning-mode all
