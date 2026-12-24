@@ -15,6 +15,7 @@ MaryTTS
 * Build with Gradle v8.14.9
 * Improve publishing
 * Ported runtime Groovy classes to Java (specifically, in Luxembourgish language component)
+* Upgraded GitHub Actions
 * Upgraded dependencies
 * Upgraded plugins
 
