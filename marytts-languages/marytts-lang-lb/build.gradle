@@ -29,10 +29,10 @@ test {
     systemProperty 'lb.userdict', "$rootDir/src/main/dist/user-dictionaries/userdict-lb.txt"
 }
 
-task generateComponentXmlDescriptor(type: GenerateComponentXmlDescriptor)
+def generateComponentXmlDescriptorTask = tasks.register('generateComponentXmlDescriptor', GenerateComponentXmlDescriptor)
 
 rootProject.distributions.main.contents {
-    from generateComponentXmlDescriptor, {
+    from generateComponentXmlDescriptorTask, {
         into 'installed'
     }
 }

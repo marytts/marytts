@@ -53,10 +53,10 @@ processResources {
     }
 }
 
-task generateComponentXmlDescriptor(type: GenerateComponentXmlDescriptor)
+def generateComponentXmlDescriptorTask = tasks.register('generateComponentXmlDescriptor', GenerateComponentXmlDescriptor)
 
 rootProject.distributions.main.contents {
-    from generateComponentXmlDescriptor, {
+    from generateComponentXmlDescriptorTask, {
         into 'installed'
     }
 }
