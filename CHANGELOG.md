@@ -63,7 +63,7 @@ MaryTTS
   * CVE-2026-40682
   * CVE-2026-42027
   * CVE-2026-42440
-* Upgraded SLF4J to v2.0.16, fixing
+* Upgraded SLF4J to v2.0.20, fixing
   * CVE-2020-9488
   * CVE-2021-44228
   * CVE-2021-44832
