@@ -4,12 +4,20 @@ MaryTTS
 [Unreleased]
 ------------
 
+### Added
+
+* Actions dependency locking
+* Dependency verification
+* Dependency version locking
+
 ### Changed
 
-* Build with Gradle v7.6.4
+* Build with Gradle v8.14.9
 * Improve publishing
 * Ported runtime Groovy classes to Java (specifically, in Luxembourgish language component)
+* Upgraded GitHub Actions
 * Upgraded dependencies
+* Upgraded plugins
 
 ### Fixed
 
@@ -17,8 +25,12 @@ MaryTTS
 * Add compability with Java 11 and 17
 * Lock down Java compatibility to 1.8
 * Reduce non-API dependency leakage (particularly `groovy-all`)
-* Dependency resolution errors following JCenter shutdown
+* Dependency resolution errors following
+  * JCenter shutdown
+  * OpenNLP model hosting changes
 * Javadoc errors in legacy, third-party code
+* Gradle deprecations
+* Compatibility with Gradle configuration cache
 
 ### Removed
 
