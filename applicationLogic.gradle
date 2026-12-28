@@ -107,10 +107,11 @@ installDist {
 }
 
 def testStartScriptsTask = tasks.register('testStartScripts') {
-    dependsOn tasks.withType(CreateStartScripts)
+    def startScriptTasks = tasks.withType(CreateStartScripts)
+    dependsOn startScriptTasks
+    def unixScripts = startScriptTasks.collect { it.unixScript }
     doLast {
-        tasks.withType(CreateStartScripts).each { startScriptTask ->
-            def unixScript = startScriptTask.unixScript
+        unixScripts.each { unixScript ->
             def lastClasspathLine = unixScript.readLines().findAll { it.contains('-classpath') }.last()
             assert lastClasspathLine =~ '\\\$APP_HOME/lib/*': "$unixScript does not contain expected classpath"
         }

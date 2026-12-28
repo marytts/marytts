@@ -30,6 +30,7 @@ MaryTTS
   * OpenNLP model hosting changes
 * Javadoc errors in legacy, third-party code
 * Gradle deprecations
+* Compatibility with Gradle configuration cache
 
 ### Removed
 
