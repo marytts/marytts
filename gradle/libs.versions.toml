@@ -1,5 +1,5 @@
 [versions]
-assertj = "3.27.2"
+assertj = "3.27.7"
 commons-collections = "3.2.2"
 commons-io = "2.22.0"
 commons-lang = "2.6"
