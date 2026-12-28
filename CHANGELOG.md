@@ -41,6 +41,8 @@ MaryTTS
 * Upgraded Commons IO to v2.22.0, fixing
   * CVE-2021-29425
   * CVE-2024-47554
+* Migrated Commons Lang to v3.22.0, fixing
+  * CVE-2025-48924
 * Upgraded Guava to v33.8.0-jre, fixing
   * CVE-2020-8908
   * CVE-2023-2976

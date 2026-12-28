@@ -31,7 +31,7 @@ package marytts.signalproc.sinusoidal.hntm.modification;
 
 import java.util.Arrays;
 
-import org.apache.commons.lang.ArrayUtils;
+import org.apache.commons.lang3.ArrayUtils;
 
 import marytts.signalproc.adaptation.prosody.BasicProsodyModifierParams;
 import marytts.signalproc.analysis.RegularizedCepstrumEstimator;

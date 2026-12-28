@@ -634,7 +634,7 @@ public class StringUtils {
 	 * @param allInOneLine
 	 *            allInOneLine
 	 * @return result.toArray(new String[0])
-	 * @deprecated Unstable due to platform-specific behavior. Use {@link org.apache.commons.lang.StringUtils#split} or similar
+	 * @deprecated Unstable due to platform-specific behavior. Use {@link org.apache.commons.lang3.StringUtils#split} or similar
 	 *             instead.
 	 */
 	@Deprecated

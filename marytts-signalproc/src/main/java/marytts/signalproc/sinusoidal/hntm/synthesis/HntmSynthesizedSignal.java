@@ -19,7 +19,7 @@
  */
 package marytts.signalproc.sinusoidal.hntm.synthesis;
 
-import org.apache.commons.lang.ArrayUtils;
+import org.apache.commons.lang3.ArrayUtils;
 
 import marytts.util.signal.SignalProcUtils;
 

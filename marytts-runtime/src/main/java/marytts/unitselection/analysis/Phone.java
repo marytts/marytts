@@ -29,7 +29,7 @@ import marytts.unitselection.select.SelectedUnit;
 import marytts.util.data.Datagram;
 import marytts.util.math.MathUtils;
 
-import org.apache.commons.lang.ArrayUtils;
+import org.apache.commons.lang3.ArrayUtils;
 import org.w3c.dom.Element;
 
 /**
@@ -167,7 +167,7 @@ public class Phone {
 	public Datagram[] getUnitDataFrames() {
 		Datagram[] leftUnitFrames = getLeftUnitFrames();
 		Datagram[] rightUnitFrames = getRightUnitFrames();
-		Datagram[] frames = (Datagram[]) ArrayUtils.addAll(leftUnitFrames, rightUnitFrames);
+		Datagram[] frames = ArrayUtils.addAll(leftUnitFrames, rightUnitFrames);
 		return frames;
 	}
 
