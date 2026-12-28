@@ -1,7 +1,7 @@
 [versions]
 assertj = "3.27.2"
 commons-collections = "3.2.2"
-commons-io = "2.18.0"
+commons-io = "2.22.0"
 commons-lang = "2.6"
 emotionml-checker = "1.2.2"
 guava = "33.7.2-jre"
