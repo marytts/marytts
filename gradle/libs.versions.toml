@@ -12,6 +12,8 @@ jama = "1.0.3"
 jtok = "1.9.4"
 junit = "4.13.2"
 log4j = "2.26.1"
+marytts-lexicon = "0.1.1"
+opennlp-models = "1.5"
 opennlp-tools = "1.9.5"
 slf4j = "2.0.20"
 swing-layout = "1.0.3"
@@ -26,13 +28,23 @@ commons-io = { group = "commons-io", name = "commons-io", version.ref = "commons
 commons-lang = { group = "org.apache.commons", name = "commons-lang3", version.ref = "commons-lang" }
 emotionml-checker = { group = "de.dfki.mary", name = "emotionml-checker-java", version.ref = "emotionml-checker" }
 guava = { group = "com.google.guava", name = "guava", version.ref = "guava" }
+hsqldb = { group = "org.hsqldb", name = "hsqldb", version.ref = "hsqldb" }
 httpcore = { group = "org.apache.httpcomponents", name = "httpcore", version.ref = "httpcore" }
 httpcore-nio = { group = "org.apache.httpcomponents", name = "httpcore-nio", version.ref = "httpcore" }
 icu4j = { group = "com.ibm.icu", name = "icu4j", version.ref = "icu4j" }
 jama = { group = "gov.nist.math", name = "jama", version.ref = "jama" }
 jtok-core = { group = "de.dfki.lt.jtok", name = "jtok-core", version.ref = "jtok" }
 junit = { group = "junit", name = "junit", version.ref = "junit" }
+marytts-lexicon-de = { group = "de.dfki.mary", name = "marytts-lexicon-de", version.ref = "marytts-lexicon" }
+marytts-lexicon-en-us-cmudict = { group = "de.dfki.mary", name = "marytts-lexicon-en_US-cmudict", version.ref = "marytts-lexicon" }
+marytts-lexicon-fr = { group = "de.dfki.mary", name = "marytts-lexicon-fr", version.ref = "marytts-lexicon" }
+marytts-lexicon-it = { group = "de.dfki.mary", name = "marytts-lexicon-it", version.ref = "marytts-lexicon" }
+marytts-lexicon-lb = { group = "de.dfki.mary", name = "marytts-lexicon-lb", version.ref = "marytts-lexicon" }
+marytts-lexicon-ru = { group = "de.dfki.mary", name = "marytts-lexicon-ru", version.ref = "marytts-lexicon" }
+marytts-lexicon-tr = { group = "de.dfki.mary", name = "marytts-lexicon-tr", version.ref = "marytts-lexicon" }
 log4j-core = { group = "org.apache.logging.log4j", name = "log4j-core", version.ref = "log4j" }
+opennlp-de-pos-maxent = { group = "org.apache.opennlp", name = "de-pos-maxent", version.ref = "opennlp-models" }
+opennlp-en-pos-maxent = { group = "org.apache.opennlp", name = "en-pos-maxent", version.ref = "opennlp-models" }
 opennlp-tools = { group = "org.apache.opennlp", name = "opennlp-tools", version.ref = "opennlp-tools" }
 slf4j-log4j12 = { group = "org.slf4j", name = "slf4j-log4j12", version.ref = "slf4j" }
 swing-layout = { group = "org.swinglabs", name = "swing-layout", version.ref = "swing-layout" }

@@ -42,8 +42,8 @@ configurations {
 
 dependencies {
     implementation project(':marytts-runtime')
-    opennlp group: 'org.apache.opennlp', name: 'en-pos-maxent', version: '1.5', ext: 'bin'
-    runtimeOnly group: 'de.dfki.mary', name: 'marytts-lexicon-en_US-cmudict', version: '0.1.1'
+    opennlp variantOf(libs.opennlp.en.pos.maxent) { artifactType 'bin' }
+    runtimeOnly libs.marytts.lexicon.en.us.cmudict
     testImplementation libs.xmlunit
     integrationTestImplementation project(':marytts-runtime').sourceSets.test.output
 }

@@ -19,7 +19,7 @@ marytts {
 
 dependencies {
     implementation project(':marytts-runtime')
-    runtimeOnly group: 'de.dfki.mary', name: 'marytts-lexicon-fr', version: '0.1.1'
+    runtimeOnly libs.marytts.lexicon.fr
     testImplementation libs.xmlunit
     integrationTestImplementation project(':marytts-runtime').sourceSets.test.output
 }
