@@ -52,6 +52,10 @@ MaryTTS
   * CVE-2022-23302
   * CVE-2022-23305
   * CVE-2022-23307
+* Upgraded OpenNLP Tools to v1.9.5, fixing
+  * CVE-2026-40682
+  * CVE-2026-42027
+  * CVE-2026-42440
 * Upgraded SLF4J to v2.0.16, fixing
   * CVE-2020-9488
   * CVE-2021-44228
