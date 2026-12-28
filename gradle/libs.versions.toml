@@ -1,6 +1,6 @@
 [versions]
 assertj = "3.27.7"
-commons-collections = "3.2.2"
+commons-collections = "4.6.0"
 commons-io = "2.22.0"
 commons-lang = "2.6"
 emotionml-checker = "1.2.3"
@@ -21,7 +21,7 @@ xmlunit = "2.14.1"
 
 [libraries]
 assertj = { group = "org.assertj", name = "assertj-core", version.ref = "assertj" }
-commons-collections = { group = "commons-collections", name = "commons-collections", version.ref = "commons-collections" }
+commons-collections = { group = "org.apache.commons", name = "commons-collections4", version.ref = "commons-collections" }
 commons-io = { group = "commons-io", name = "commons-io", version.ref = "commons-io" }
 commons-lang = { group = "commons-lang", name = "commons-lang", version.ref = "commons-lang" }
 emotionml-checker = { group = "de.dfki.mary", name = "emotionml-checker-java", version.ref = "emotionml-checker" }

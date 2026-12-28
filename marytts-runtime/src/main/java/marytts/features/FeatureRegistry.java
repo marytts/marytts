@@ -30,7 +30,7 @@ import java.util.TreeSet;
 
 import marytts.modules.synthesis.Voice;
 
-import org.apache.commons.collections.map.MultiKeyMap;
+import org.apache.commons.collections4.map.MultiKeyMap;
 
 /**
  * @author marc
@@ -46,7 +46,8 @@ public class FeatureRegistry {
 	private static Map<Locale, FeatureProcessorManager> managersByLocale = new HashMap<Locale, FeatureProcessorManager>();
 	private static Map<Voice, FeatureProcessorManager> managersByVoice = new HashMap<Voice, FeatureProcessorManager>();
 	private static FeatureProcessorManager fallbackManager = null;
-	private static MultiKeyMap/* <Locale+String listing features, TargetFeatureComputer> */computers = new MultiKeyMap();
+	// keys: FeatureProcessorManager, String listing features
+	private static MultiKeyMap<Object, TargetFeatureComputer> computers = new MultiKeyMap<>();
 
 	/**
 	 * Set the given feature processor manager as the one to use for the given locale.
@@ -206,7 +207,7 @@ public class FeatureRegistry {
 
 			}
 		}
-		TargetFeatureComputer tfc = (TargetFeatureComputer) computers.get(mgr, features);
+		TargetFeatureComputer tfc = computers.get(mgr, features);
 		if (tfc == null) {
 			tfc = new TargetFeatureComputer(mgr, features);
 		}

@@ -35,7 +35,7 @@ import marytts.util.MaryRuntimeUtils;
 import marytts.util.MaryUtils;
 import marytts.server.MaryProperties;
 
-import org.apache.commons.collections.map.MultiKeyMap;
+import org.apache.commons.collections4.map.MultiKeyMap;
 import org.apache.logging.log4j.Logger;
 
 /**
@@ -47,7 +47,8 @@ import org.apache.logging.log4j.Logger;
  *
  */
 public class ModuleRegistry {
-	private static MultiKeyMap mkm;
+	// keys: MaryDataType, Locale, Voice
+	private static MultiKeyMap<Object, List<MaryModule>> mkm;
 	private static List<MaryModule> allModules;
 	private static boolean registrationComplete;
 	private static Logger logger;
@@ -61,7 +62,7 @@ public class ModuleRegistry {
 	 * Create a new, empty module repository.
 	 */
 	static {
-		mkm = new MultiKeyMap();
+		mkm = new MultiKeyMap<>();
 		allModules = new ArrayList<MaryModule>();
 		registrationComplete = false;
 		logger = MaryUtils.getLogger("ModuleRegistry");
@@ -113,17 +114,12 @@ public class ModuleRegistry {
 	 * @throws IllegalStateException
 	 *             if called after registration is complete.
 	 */
-	@SuppressWarnings("unchecked")
 	public static void registerModule(MaryModule module, Locale locale, Voice voice) throws IllegalStateException {
 		if (registrationComplete)
 			throw new IllegalStateException("cannot register modules after registration is complete");
 		MaryDataType type = module.getInputType();
-		Object o = mkm.get(type, locale, voice);
-		List<MaryModule> l;
-		if (o != null) {
-			assert o instanceof List : "Expected List of MaryModules, got " + o.getClass();
-			l = (List<MaryModule>) o;
-		} else {
+		List<MaryModule> l = mkm.get(type, locale, voice);
+		if (l == null) {
 			l = new ArrayList<MaryModule>(1);
 			mkm.put(type, locale, voice, l);
 		}
@@ -381,24 +377,23 @@ public class ModuleRegistry {
 	 * @throws IllegalStateException
 	 *             if called when registration is not yet complete.
 	 */
-	@SuppressWarnings("unchecked")
 	private static List<MaryModule> get(MaryDataType type, Locale locale, Voice voice) throws IllegalStateException {
 		if (!registrationComplete)
 			throw new IllegalStateException("Cannot inquire about modules while registration is ongoing");
 		LinkedHashMap<MaryDataType, MaryModule> results = new LinkedHashMap<MaryDataType, MaryModule>();
 		// First, get all results:
 		List<List<MaryModule>> listOfLists = new ArrayList<List<MaryModule>>();
-		listOfLists.add((List<MaryModule>) mkm.get(type, locale, voice));
+		listOfLists.add(mkm.get(type, locale, voice));
 		Locale langOnly = locale != null ? new Locale(locale.getLanguage()) : null;
 		boolean haveCountry = langOnly == null ? false : !langOnly.equals(locale);
 		if (haveCountry) {
-			listOfLists.add((List<MaryModule>) mkm.get(type, langOnly, voice));
+			listOfLists.add(mkm.get(type, langOnly, voice));
 		}
-		listOfLists.add((List<MaryModule>) mkm.get(type, locale, null));
+		listOfLists.add(mkm.get(type, locale, null));
 		if (haveCountry) {
-			listOfLists.add((List<MaryModule>) mkm.get(type, langOnly, null));
+			listOfLists.add(mkm.get(type, langOnly, null));
 		}
-		listOfLists.add((List<MaryModule>) mkm.get(type, null, null));
+		listOfLists.add(mkm.get(type, null, null));
 		// Now, for each mary output type, keep only the most specific module,
 		// and return the list ordered by the specificity of modules (most specific first):
 		for (List<MaryModule> list : listOfLists) {
