@@ -27,7 +27,7 @@ package marytts.util.math;
  */
 public class ArrayUtils {
 	/**
-	 * @deprecated use {@link org.apache.commons.lang.ArrayUtils#clone} instead
+	 * @deprecated use {@link org.apache.commons.lang3.ArrayUtils#clone} instead
 	 * @param orig
 	 *            orig
 	 * @return subarray(orig, 0, orig.length) if orig != null, null otherwise
@@ -40,7 +40,7 @@ public class ArrayUtils {
 	}
 
 	/**
-	 * @deprecated use {@link org.apache.commons.lang.ArrayUtils#clone} instead
+	 * @deprecated use {@link org.apache.commons.lang3.ArrayUtils#clone} instead
 	 * @param orig
 	 *            orig
 	 * @return subarray(orig, 0, orig.length) if orig != null, null otherwise
@@ -53,7 +53,7 @@ public class ArrayUtils {
 	}
 
 	/**
-	 * @deprecated use {@link org.apache.commons.lang.ArrayUtils#clone} instead
+	 * @deprecated use {@link org.apache.commons.lang3.ArrayUtils#clone} instead
 	 * @param orig
 	 *            orig
 	 * @return subarray(orig, 0, orig.length) if orig != null, null otherwise
@@ -66,7 +66,7 @@ public class ArrayUtils {
 	}
 
 	/**
-	 * @deprecated use {@link org.apache.commons.lang.ArrayUtils#clone} instead
+	 * @deprecated use {@link org.apache.commons.lang3.ArrayUtils#clone} instead
 	 * @param orig
 	 *            orig
 	 * @return subarray(orig, 0, orig.length) if orig != null, null otherwise
@@ -79,7 +79,7 @@ public class ArrayUtils {
 	}
 
 	/**
-	 * @deprecated use {@link org.apache.commons.lang.ArrayUtils#clone} instead
+	 * @deprecated use {@link org.apache.commons.lang3.ArrayUtils#clone} instead
 	 * @param orig
 	 *            orig
 	 * @return subarray(orig, 0, orig.length) if orig != null, null otherwise
@@ -92,7 +92,7 @@ public class ArrayUtils {
 	}
 
 	/**
-	 * @deprecated use {@link org.apache.commons.lang.ArrayUtils#clone} instead
+	 * @deprecated use {@link org.apache.commons.lang3.ArrayUtils#clone} instead
 	 * @param orig
 	 *            orig
 	 * @return subarray(orig, 0, orig.length) if orig != null, null otherwise
@@ -451,7 +451,7 @@ public class ArrayUtils {
 	/**
 	 * Returns the vector [x y]
 	 *
-	 * @deprecated use {@link org.apache.commons.lang.ArrayUtils#addAll} instead
+	 * @deprecated use {@link org.apache.commons.lang3.ArrayUtils#addAll} instead
 	 * @param x
 	 *            x
 	 * @param y
@@ -486,7 +486,7 @@ public class ArrayUtils {
 	/**
 	 * Returns the vector [x y]
 	 *
-	 * @deprecated use {@link org.apache.commons.lang.ArrayUtils#addAll} instead
+	 * @deprecated use {@link org.apache.commons.lang3.ArrayUtils#addAll} instead
 	 * @param x
 	 *            x
 	 * @param y

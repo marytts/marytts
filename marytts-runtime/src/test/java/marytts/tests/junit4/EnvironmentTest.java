@@ -34,8 +34,6 @@ import javax.xml.parsers.DocumentBuilderFactory;
 import marytts.datatypes.MaryXML;
 import marytts.util.MaryRuntimeUtils;
 
-import org.apache.commons.lang.SystemUtils;
-
 import org.junit.Test;
 
 import org.w3c.dom.Document;

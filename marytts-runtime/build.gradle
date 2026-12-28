@@ -12,15 +12,14 @@ dependencies {
     api libs.commons.collections
     implementation libs.emotionml.checker
     api libs.guava
-    implementation group: 'org.hsqldb', name: 'hsqldb', version: libs.versions.hsqldb.get(), classifier: 'jdk8'
+    implementation variantOf(libs.hsqldb) { classifier 'jdk8' }
     implementation libs.httpcore
     implementation libs.httpcore.nio
     api libs.icu4j
-    implementation libs.jtok.core, {
-        exclude group: 'log4j', module: 'log4j'
-    }
-    implementation libs.slf4j.log4j12
+    implementation libs.jtok.core
+    runtimeOnly libs.log4j.slf4j2.impl
     implementation libs.opennlp.tools
+    runtimeOnly libs.slf4j.api
     implementation libs.trove4j
     testImplementation libs.junit
     testImplementation libs.assertj

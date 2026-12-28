@@ -30,7 +30,9 @@ import java.util.TreeSet;
 
 import marytts.modules.synthesis.Voice;
 
-import org.apache.commons.collections.map.MultiKeyMap;
+import org.apache.commons.collections4.keyvalue.MultiKey;
+import org.apache.commons.collections4.map.LRUMap;
+import org.apache.commons.collections4.map.MultiKeyMap;
 
 /**
  * @author marc
@@ -46,7 +48,14 @@ public class FeatureRegistry {
 	private static Map<Locale, FeatureProcessorManager> managersByLocale = new HashMap<Locale, FeatureProcessorManager>();
 	private static Map<Voice, FeatureProcessorManager> managersByVoice = new HashMap<Voice, FeatureProcessorManager>();
 	private static FeatureProcessorManager fallbackManager = null;
-	private static MultiKeyMap/* <Locale+String listing features, TargetFeatureComputer> */computers = new MultiKeyMap();
+	/**
+	 * Maximum number of cached target feature computers. The cache is bounded because the list of features can come from a client
+	 * request.
+	 */
+	private static final int MAX_CACHED_COMPUTERS = 100;
+	// keys: FeatureProcessorManager, String listing features; guarded by synchronizing on computers
+	private static final MultiKeyMap<Object, TargetFeatureComputer> computers = MultiKeyMap
+			.multiKeyMap(new LRUMap<MultiKey<?>, TargetFeatureComputer>(MAX_CACHED_COMPUTERS));
 
 	/**
 	 * Set the given feature processor manager as the one to use for the given locale.
@@ -206,11 +215,14 @@ public class FeatureRegistry {
 
 			}
 		}
-		TargetFeatureComputer tfc = (TargetFeatureComputer) computers.get(mgr, features);
-		if (tfc == null) {
-			tfc = new TargetFeatureComputer(mgr, features);
+		synchronized (computers) {
+			TargetFeatureComputer tfc = computers.get(mgr, features);
+			if (tfc == null) {
+				tfc = new TargetFeatureComputer(mgr, features);
+				computers.put(mgr, features, tfc);
+			}
+			return tfc;
 		}
-		return tfc;
 	}
 
 	/**

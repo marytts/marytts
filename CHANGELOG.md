@@ -22,7 +22,7 @@ MaryTTS
 ### Fixed
 
 * Migrate CI/CD from Travis to GitHub Actions
-* Add compability with Java 11 and 17
+* Add compatibility with Java 11 and 17
 * Lock down Java compatibility to 1.8
 * Reduce non-API dependency leakage (particularly `groovy-all`)
 * Dependency resolution errors following
@@ -31,6 +31,7 @@ MaryTTS
 * Javadoc errors in legacy, third-party code
 * Gradle deprecations
 * Compatibility with Gradle configuration cache
+* Target feature computers are now cached instead of being recreated on every request
 
 ### Removed
 
@@ -38,21 +39,34 @@ MaryTTS
 
 ### Security
 
-* Upgraded Commons IO to v2.18.0, fixing
+* Upgraded Commons IO to v2.22.0, fixing
   * CVE-2021-29425
   * CVE-2024-47554
-* Upgraded Guava to v33.4.0-jre, fixing
+* Migrated Commons Lang to v3.22.0, fixing
+  * CVE-2025-48924
+* Upgraded Guava to v33.8.0-jre, fixing
   * CVE-2020-8908
   * CVE-2023-2976
+  * CVE-2026-102554
 * Upgraded HSQLDB to v2.7.4, fixing
   * CVE-2022-41853
-* Upgraded Log4J to v2.24.3, fixing
+* Upgraded Log4J to v2.26.1, fixing
   * CVE-2019-17571
   * CVE-2021-4104
   * CVE-2022-23302
   * CVE-2022-23305
   * CVE-2022-23307
-* Upgraded SLF4J to v2.0.16, fixing
+  * CVE-2025-68161
+  * CVE-2026-34477
+  * CVE-2026-34478
+  * CVE-2026-34479
+  * CVE-2026-34480
+  * CVE-2026-49844
+* Upgraded OpenNLP Tools to v1.9.5, fixing
+  * CVE-2026-40682
+  * CVE-2026-42027
+  * CVE-2026-42440
+* Upgraded SLF4J to v2.0.20, fixing
   * CVE-2020-9488
   * CVE-2021-44228
   * CVE-2021-44832
