@@ -17,7 +17,7 @@ slf4j = "2.0.20"
 swing-layout = "1.0.3"
 testng = "7.5.1"
 trove4j = "2.1.0"
-xmlunit = "2.10.0"
+xmlunit = "2.14.1"
 
 [libraries]
 assertj = { group = "org.assertj", name = "assertj-core", version.ref = "assertj" }
