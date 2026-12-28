@@ -47,12 +47,18 @@ MaryTTS
   * CVE-2026-102554
 * Upgraded HSQLDB to v2.7.4, fixing
   * CVE-2022-41853
-* Upgraded Log4J to v2.24.3, fixing
+* Upgraded Log4J to v2.26.1, fixing
   * CVE-2019-17571
   * CVE-2021-4104
   * CVE-2022-23302
   * CVE-2022-23305
   * CVE-2022-23307
+  * CVE-2025-68161
+  * CVE-2026-34477
+  * CVE-2026-34478
+  * CVE-2026-34479
+  * CVE-2026-34480
+  * CVE-2026-49844
 * Upgraded OpenNLP Tools to v1.9.5, fixing
   * CVE-2026-40682
   * CVE-2026-42027
