@@ -22,7 +22,7 @@ MaryTTS
 ### Fixed
 
 * Migrate CI/CD from Travis to GitHub Actions
-* Add compability with Java 11 and 17
+* Add compatibility with Java 11 and 17
 * Lock down Java compatibility to 1.8
 * Reduce non-API dependency leakage (particularly `groovy-all`)
 * Dependency resolution errors following
@@ -31,6 +31,7 @@ MaryTTS
 * Javadoc errors in legacy, third-party code
 * Gradle deprecations
 * Compatibility with Gradle configuration cache
+* Target feature computers are now cached instead of being recreated on every request
 
 ### Removed
 
