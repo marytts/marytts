@@ -16,7 +16,7 @@ opennlp-tools = "1.9.5"
 slf4j = "2.0.20"
 swing-layout = "1.0.3"
 testng = "7.5.1"
-trove4j = "2.0.2"
+trove4j = "2.1.0"
 xmlunit = "2.10.0"
 
 [libraries]
