@@ -35,6 +35,8 @@ icu4j = { group = "com.ibm.icu", name = "icu4j", version.ref = "icu4j" }
 jama = { group = "gov.nist.math", name = "jama", version.ref = "jama" }
 jtok-core = { group = "de.dfki.lt.jtok", name = "jtok-core", version.ref = "jtok" }
 junit = { group = "junit", name = "junit", version.ref = "junit" }
+log4j-core = { group = "org.apache.logging.log4j", name = "log4j-core", version.ref = "log4j" }
+log4j-slf4j2-impl = { group = "org.apache.logging.log4j", name = "log4j-slf4j2-impl", version.ref = "log4j" }
 marytts-lexicon-de = { group = "de.dfki.mary", name = "marytts-lexicon-de", version.ref = "marytts-lexicon" }
 marytts-lexicon-en-us-cmudict = { group = "de.dfki.mary", name = "marytts-lexicon-en_US-cmudict", version.ref = "marytts-lexicon" }
 marytts-lexicon-fr = { group = "de.dfki.mary", name = "marytts-lexicon-fr", version.ref = "marytts-lexicon" }
@@ -42,11 +44,10 @@ marytts-lexicon-it = { group = "de.dfki.mary", name = "marytts-lexicon-it", vers
 marytts-lexicon-lb = { group = "de.dfki.mary", name = "marytts-lexicon-lb", version.ref = "marytts-lexicon" }
 marytts-lexicon-ru = { group = "de.dfki.mary", name = "marytts-lexicon-ru", version.ref = "marytts-lexicon" }
 marytts-lexicon-tr = { group = "de.dfki.mary", name = "marytts-lexicon-tr", version.ref = "marytts-lexicon" }
-log4j-core = { group = "org.apache.logging.log4j", name = "log4j-core", version.ref = "log4j" }
 opennlp-de-pos-maxent = { group = "org.apache.opennlp", name = "de-pos-maxent", version.ref = "opennlp-models" }
 opennlp-en-pos-maxent = { group = "org.apache.opennlp", name = "en-pos-maxent", version.ref = "opennlp-models" }
 opennlp-tools = { group = "org.apache.opennlp", name = "opennlp-tools", version.ref = "opennlp-tools" }
-slf4j-log4j12 = { group = "org.slf4j", name = "slf4j-log4j12", version.ref = "slf4j" }
+slf4j-api = { group = "org.slf4j", name = "slf4j-api", version.ref = "slf4j" }
 swing-layout = { group = "org.swinglabs", name = "swing-layout", version.ref = "swing-layout" }
 testng = { group = "org.testng", name = "testng", version.ref = "testng" }
 trove4j = { group = "net.sf.trove4j", name = "trove4j", version.ref = "trove4j" }
