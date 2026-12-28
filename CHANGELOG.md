@@ -41,9 +41,10 @@ MaryTTS
 * Upgraded Commons IO to v2.18.0, fixing
   * CVE-2021-29425
   * CVE-2024-47554
-* Upgraded Guava to v33.4.0-jre, fixing
+* Upgraded Guava to v33.7.2-jre, fixing
   * CVE-2020-8908
   * CVE-2023-2976
+  * CVE-2026-102554
 * Upgraded HSQLDB to v2.7.4, fixing
   * CVE-2022-41853
 * Upgraded Log4J to v2.24.3, fixing
